@@ -1,5 +1,13 @@
 package edu.stanford.hivdb.sars2;
 
+import java.io.IOException;
+import java.io.InputStream;
+import java.io.InputStreamReader;
+import java.net.URI;
+import java.net.http.HttpClient;
+import java.net.http.HttpRequest;
+import java.net.http.HttpResponse;
+import java.nio.charset.StandardCharsets;
 import java.util.ArrayList;
 import java.util.Collection;
 import java.util.Collections;
@@ -9,11 +17,9 @@ import java.util.Map;
 import java.util.SortedSet;
 import java.util.TreeSet;
 import java.util.stream.Collectors;
+import java.util.zip.GZIPInputStream;
 
 import com.google.gson.reflect.TypeToken;
-import com.mashape.unirest.http.HttpResponse;
-import com.mashape.unirest.http.Unirest;
-import com.mashape.unirest.http.exceptions.UnirestException;
 
 import edu.stanford.hivdb.mutations.Mutation;
 import edu.stanford.hivdb.mutations.MutationSet;
@@ -62,13 +68,25 @@ public class SARS2MutationComment {
 	
 	private static List<SARS2MutationComment> getInstances(String cmtVersion) {
 		if (!singletons.containsKey(cmtVersion)) {
-			HttpResponse<String> response;
+			HttpResponse<InputStream> response;
 			Map<String, Object> results;
-			try {
-				response = Unirest.get(URL_PREFIX + cmtVersion + ".json")
-					.asString();
-				results = Json.loads(response.getBody(), new TypeToken<Map<String, Object>>() {});
-			} catch (UnirestException e) {
+			try (
+				HttpClient client = HttpClient.newBuilder()
+					.followRedirects(HttpClient.Redirect.NORMAL)
+					.build()
+			) {
+				response = client.send(
+					HttpRequest.newBuilder(URI.create(URL_PREFIX + cmtVersion + ".json")).build(),
+					HttpResponse.BodyHandlers.ofInputStream());
+				InputStream body = response.body();
+				// The files are stored compressed; HttpClient doesn't decode them
+				if (response.headers().firstValue("Content-Encoding").orElse("").equals("gzip")) {
+					body = new GZIPInputStream(body);
+				}
+				results = Json.loads(
+					new InputStreamReader(body, StandardCharsets.UTF_8),
+					new TypeToken<Map<String, Object>>() {});
+			} catch (IOException | InterruptedException e) {
 				throw new RuntimeException(e);
 			}
 			cmtVersion = (String) results.get("version");
