@@ -1,0 +1,3674 @@
+{
+  "MAB": [
+    {
+      "gene": "S",
+      "position": 234,
+      "aa": "Q",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 335,
+      "aa": "G",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 336,
+      "aa": "G",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 337,
+      "aa": "A",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 337,
+      "aa": "C",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 337,
+      "aa": "D",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 337,
+      "aa": "E",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 337,
+      "aa": "G",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 337,
+      "aa": "H",
+      "invivo_selected": true
+    },
+    {
+      "gene": "S",
+      "position": 337,
+      "aa": "K",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 337,
+      "aa": "L",
+      "invivo_selected": true
+    },
+    {
+      "gene": "S",
+      "position": 337,
+      "aa": "M",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 337,
+      "aa": "N",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 337,
+      "aa": "Q",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 337,
+      "aa": "R",
+      "invivo_selected": true
+    },
+    {
+      "gene": "S",
+      "position": 337,
+      "aa": "S",
+      "invivo_selected": true
+    },
+    {
+      "gene": "S",
+      "position": 337,
+      "aa": "T",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 340,
+      "aa": "A",
+      "invivo_selected": true
+    },
+    {
+      "gene": "S",
+      "position": 340,
+      "aa": "D",
+      "invivo_selected": true
+    },
+    {
+      "gene": "S",
+      "position": 340,
+      "aa": "G",
+      "invivo_selected": true
+    },
+    {
+      "gene": "S",
+      "position": 340,
+      "aa": "K",
+      "invivo_selected": true
+    },
+    {
+      "gene": "S",
+      "position": 340,
+      "aa": "L",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 340,
+      "aa": "M",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 340,
+      "aa": "N",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 340,
+      "aa": "P",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 340,
+      "aa": "Q",
+      "invivo_selected": true
+    },
+    {
+      "gene": "S",
+      "position": 340,
+      "aa": "S",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 340,
+      "aa": "T",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 340,
+      "aa": "V",
+      "invivo_selected": true
+    },
+    {
+      "gene": "S",
+      "position": 344,
+      "aa": "E",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 345,
+      "aa": "K",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 345,
+      "aa": "P",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 345,
+      "aa": "R",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 346,
+      "aa": "A",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 346,
+      "aa": "C",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 346,
+      "aa": "D",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 346,
+      "aa": "E",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 346,
+      "aa": "F",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 346,
+      "aa": "G",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 346,
+      "aa": "H",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 346,
+      "aa": "I",
+      "invivo_selected": true
+    },
+    {
+      "gene": "S",
+      "position": 346,
+      "aa": "K",
+      "invivo_selected": true
+    },
+    {
+      "gene": "S",
+      "position": 346,
+      "aa": "L",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 346,
+      "aa": "M",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 346,
+      "aa": "N",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 346,
+      "aa": "Q",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 346,
+      "aa": "S",
+      "invivo_selected": true
+    },
+    {
+      "gene": "S",
+      "position": 346,
+      "aa": "T",
+      "invivo_selected": true
+    },
+    {
+      "gene": "S",
+      "position": 346,
+      "aa": "V",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 346,
+      "aa": "W",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 346,
+      "aa": "Y",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 356,
+      "aa": "Q",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 356,
+      "aa": "T",
+      "invivo_selected": true
+    },
+    {
+      "gene": "S",
+      "position": 358,
+      "aa": "C",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 358,
+      "aa": "W",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 358,
+      "aa": "Y",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 361,
+      "aa": "E",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 361,
+      "aa": "N",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 361,
+      "aa": "P",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 363,
+      "aa": "L",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 365,
+      "aa": "A",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 365,
+      "aa": "C",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 365,
+      "aa": "G",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 365,
+      "aa": "P",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 368,
+      "aa": "D",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 371,
+      "aa": "F",
+      "invivo_selected": true
+    },
+    {
+      "gene": "S",
+      "position": 371,
+      "aa": "L",
+      "invivo_selected": true
+    },
+    {
+      "gene": "S",
+      "position": 371,
+      "aa": "N",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 377,
+      "aa": "K",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 405,
+      "aa": "E",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 405,
+      "aa": "K",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 405,
+      "aa": "N",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 405,
+      "aa": "R",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 406,
+      "aa": "D",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 406,
+      "aa": "W",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 408,
+      "aa": "W",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 415,
+      "aa": "D",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 415,
+      "aa": "G",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 417,
+      "aa": "A",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 417,
+      "aa": "C",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 417,
+      "aa": "D",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 417,
+      "aa": "E",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 417,
+      "aa": "F",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 417,
+      "aa": "G",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 417,
+      "aa": "H",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 417,
+      "aa": "I",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 417,
+      "aa": "L",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 417,
+      "aa": "M",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 417,
+      "aa": "N",
+      "invivo_selected": true
+    },
+    {
+      "gene": "S",
+      "position": 417,
+      "aa": "P",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 417,
+      "aa": "Q",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 417,
+      "aa": "R",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 417,
+      "aa": "S",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 417,
+      "aa": "T",
+      "invivo_selected": true
+    },
+    {
+      "gene": "S",
+      "position": 417,
+      "aa": "V",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 417,
+      "aa": "W",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 417,
+      "aa": "Y",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 420,
+      "aa": "A",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 420,
+      "aa": "E",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 420,
+      "aa": "K",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 420,
+      "aa": "M",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 420,
+      "aa": "N",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 420,
+      "aa": "Q",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 420,
+      "aa": "R",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 420,
+      "aa": "S",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 421,
+      "aa": "L",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 421,
+      "aa": "W",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 439,
+      "aa": "K",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 439,
+      "aa": "S",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 439,
+      "aa": "T",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 439,
+      "aa": "Y",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 440,
+      "aa": "D",
+      "invivo_selected": true
+    },
+    {
+      "gene": "S",
+      "position": 440,
+      "aa": "E",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 440,
+      "aa": "F",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 440,
+      "aa": "I",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 440,
+      "aa": "K",
+      "invivo_selected": true
+    },
+    {
+      "gene": "S",
+      "position": 440,
+      "aa": "L",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 440,
+      "aa": "M",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 440,
+      "aa": "Q",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 440,
+      "aa": "R",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 440,
+      "aa": "T",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 440,
+      "aa": "V",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 440,
+      "aa": "Y",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 441,
+      "aa": "S",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 443,
+      "aa": "N",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 443,
+      "aa": "Q",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 443,
+      "aa": "Y",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 444,
+      "aa": "A",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 444,
+      "aa": "C",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 444,
+      "aa": "D",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 444,
+      "aa": "E",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 444,
+      "aa": "F",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 444,
+      "aa": "G",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 444,
+      "aa": "H",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 444,
+      "aa": "I",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 444,
+      "aa": "L",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 444,
+      "aa": "M",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 444,
+      "aa": "N",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 444,
+      "aa": "P",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 444,
+      "aa": "Q",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 444,
+      "aa": "R",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 444,
+      "aa": "S",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 444,
+      "aa": "T",
+      "invivo_selected": true
+    },
+    {
+      "gene": "S",
+      "position": 444,
+      "aa": "V",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 444,
+      "aa": "W",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 444,
+      "aa": "Y",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 445,
+      "aa": "A",
+      "invivo_selected": true
+    },
+    {
+      "gene": "S",
+      "position": 445,
+      "aa": "C",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 445,
+      "aa": "D",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 445,
+      "aa": "E",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 445,
+      "aa": "F",
+      "invivo_selected": true
+    },
+    {
+      "gene": "S",
+      "position": 445,
+      "aa": "G",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 445,
+      "aa": "H",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 445,
+      "aa": "I",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 445,
+      "aa": "K",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 445,
+      "aa": "L",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 445,
+      "aa": "M",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 445,
+      "aa": "N",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 445,
+      "aa": "P",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 445,
+      "aa": "Q",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 445,
+      "aa": "R",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 445,
+      "aa": "S",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 445,
+      "aa": "T",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 445,
+      "aa": "W",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 445,
+      "aa": "Y",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 446,
+      "aa": "A",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 446,
+      "aa": "C",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 446,
+      "aa": "D",
+      "invivo_selected": true
+    },
+    {
+      "gene": "S",
+      "position": 446,
+      "aa": "E",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 446,
+      "aa": "F",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 446,
+      "aa": "H",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 446,
+      "aa": "I",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 446,
+      "aa": "K",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 446,
+      "aa": "L",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 446,
+      "aa": "M",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 446,
+      "aa": "N",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 446,
+      "aa": "P",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 446,
+      "aa": "Q",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 446,
+      "aa": "R",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 446,
+      "aa": "S",
+      "invivo_selected": true
+    },
+    {
+      "gene": "S",
+      "position": 446,
+      "aa": "T",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 446,
+      "aa": "V",
+      "invivo_selected": true
+    },
+    {
+      "gene": "S",
+      "position": 446,
+      "aa": "W",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 446,
+      "aa": "Y",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 447,
+      "aa": "A",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 447,
+      "aa": "C",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 447,
+      "aa": "D",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 447,
+      "aa": "E",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 447,
+      "aa": "F",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 447,
+      "aa": "H",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 447,
+      "aa": "I",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 447,
+      "aa": "K",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 447,
+      "aa": "L",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 447,
+      "aa": "M",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 447,
+      "aa": "N",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 447,
+      "aa": "P",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 447,
+      "aa": "Q",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 447,
+      "aa": "R",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 447,
+      "aa": "S",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 447,
+      "aa": "T",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 447,
+      "aa": "V",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 447,
+      "aa": "Y",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 448,
+      "aa": "A",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 448,
+      "aa": "C",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 448,
+      "aa": "D",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 448,
+      "aa": "E",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 448,
+      "aa": "G",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 448,
+      "aa": "H",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 448,
+      "aa": "K",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 448,
+      "aa": "P",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 448,
+      "aa": "Q",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 448,
+      "aa": "R",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 448,
+      "aa": "T",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 448,
+      "aa": "V",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 448,
+      "aa": "Y",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 449,
+      "aa": "D",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 449,
+      "aa": "K",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 449,
+      "aa": "L",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 449,
+      "aa": "P",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 449,
+      "aa": "R",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 449,
+      "aa": "T",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 450,
+      "aa": "D",
+      "invivo_selected": true
+    },
+    {
+      "gene": "S",
+      "position": 450,
+      "aa": "E",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 450,
+      "aa": "K",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 450,
+      "aa": "P",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 450,
+      "aa": "T",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 452,
+      "aa": "D",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 452,
+      "aa": "E",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 452,
+      "aa": "K",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 452,
+      "aa": "M",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 452,
+      "aa": "Q",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 452,
+      "aa": "R",
+      "invivo_selected": true
+    },
+    {
+      "gene": "S",
+      "position": 452,
+      "aa": "W",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 453,
+      "aa": "A",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 453,
+      "aa": "F",
+      "invivo_selected": true
+    },
+    {
+      "gene": "S",
+      "position": 453,
+      "aa": "H",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 453,
+      "aa": "K",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 453,
+      "aa": "M",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 453,
+      "aa": "R",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 453,
+      "aa": "S",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 453,
+      "aa": "V",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 455,
+      "aa": "A",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 455,
+      "aa": "C",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 455,
+      "aa": "E",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 455,
+      "aa": "F",
+      "invivo_selected": true
+    },
+    {
+      "gene": "S",
+      "position": 455,
+      "aa": "G",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 455,
+      "aa": "H",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 455,
+      "aa": "M",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 455,
+      "aa": "N",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 455,
+      "aa": "P",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 455,
+      "aa": "R",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 455,
+      "aa": "S",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 455,
+      "aa": "T",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 455,
+      "aa": "W",
+      "invivo_selected": true
+    },
+    {
+      "gene": "S",
+      "position": 455,
+      "aa": "Y",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 456,
+      "aa": "A",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 456,
+      "aa": "C",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 456,
+      "aa": "G",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 456,
+      "aa": "H",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 456,
+      "aa": "I",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 456,
+      "aa": "K",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 456,
+      "aa": "L",
+      "invivo_selected": true
+    },
+    {
+      "gene": "S",
+      "position": 456,
+      "aa": "M",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 456,
+      "aa": "Q",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 456,
+      "aa": "R",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 456,
+      "aa": "T",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 456,
+      "aa": "V",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 456,
+      "aa": "Y",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 457,
+      "aa": "N",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 459,
+      "aa": "P",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 460,
+      "aa": "A",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 460,
+      "aa": "C",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 460,
+      "aa": "D",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 460,
+      "aa": "E",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 460,
+      "aa": "F",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 460,
+      "aa": "G",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 460,
+      "aa": "H",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 460,
+      "aa": "I",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 460,
+      "aa": "K",
+      "invivo_selected": true
+    },
+    {
+      "gene": "S",
+      "position": 460,
+      "aa": "L",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 460,
+      "aa": "M",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 460,
+      "aa": "P",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 460,
+      "aa": "Q",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 460,
+      "aa": "R",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 460,
+      "aa": "S",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 460,
+      "aa": "T",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 460,
+      "aa": "V",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 460,
+      "aa": "Y",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 472,
+      "aa": "C",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 472,
+      "aa": "D",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 472,
+      "aa": "E",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 472,
+      "aa": "G",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 472,
+      "aa": "K",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 472,
+      "aa": "N",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 472,
+      "aa": "P",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 472,
+      "aa": "S",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 472,
+      "aa": "W",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 472,
+      "aa": "Y",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 473,
+      "aa": "A",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 473,
+      "aa": "C",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 473,
+      "aa": "E",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 473,
+      "aa": "I",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 473,
+      "aa": "L",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 473,
+      "aa": "M",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 473,
+      "aa": "N",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 473,
+      "aa": "Q",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 473,
+      "aa": "S",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 473,
+      "aa": "T",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 473,
+      "aa": "V",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 475,
+      "aa": "D",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 475,
+      "aa": "E",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 475,
+      "aa": "F",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 475,
+      "aa": "I",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 475,
+      "aa": "K",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 475,
+      "aa": "M",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 475,
+      "aa": "N",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 475,
+      "aa": "Q",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 475,
+      "aa": "R",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 475,
+      "aa": "V",
+      "invivo_selected": true
+    },
+    {
+      "gene": "S",
+      "position": 475,
+      "aa": "Y",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 476,
+      "aa": "D",
+      "invivo_selected": true
+    },
+    {
+      "gene": "S",
+      "position": 476,
+      "aa": "E",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 476,
+      "aa": "H",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 476,
+      "aa": "K",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 476,
+      "aa": "N",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 476,
+      "aa": "Q",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 476,
+      "aa": "R",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 476,
+      "aa": "T",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 478,
+      "aa": "D",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 482,
+      "aa": "P",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 483,
+      "aa": "A",
+      "invivo_selected": true
+    },
+    {
+      "gene": "S",
+      "position": 483,
+      "aa": "D",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 483,
+      "aa": "E",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 483,
+      "aa": "H",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 483,
+      "aa": "K",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 483,
+      "aa": "N",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 483,
+      "aa": "Q",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 483,
+      "aa": "R",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 483,
+      "aa": "S",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 483,
+      "aa": "W",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 483,
+      "aa": "Y",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 484,
+      "aa": "A",
+      "invivo_selected": true
+    },
+    {
+      "gene": "S",
+      "position": 484,
+      "aa": "C",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 484,
+      "aa": "D",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 484,
+      "aa": "F",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 484,
+      "aa": "G",
+      "invivo_selected": true
+    },
+    {
+      "gene": "S",
+      "position": 484,
+      "aa": "H",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 484,
+      "aa": "I",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 484,
+      "aa": "K",
+      "invivo_selected": true
+    },
+    {
+      "gene": "S",
+      "position": 484,
+      "aa": "L",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 484,
+      "aa": "M",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 484,
+      "aa": "N",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 484,
+      "aa": "P",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 484,
+      "aa": "Q",
+      "invivo_selected": true
+    },
+    {
+      "gene": "S",
+      "position": 484,
+      "aa": "R",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 484,
+      "aa": "S",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 484,
+      "aa": "T",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 484,
+      "aa": "V",
+      "invivo_selected": true
+    },
+    {
+      "gene": "S",
+      "position": 484,
+      "aa": "W",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 484,
+      "aa": "Y",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 485,
+      "aa": "D",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 485,
+      "aa": "H",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 485,
+      "aa": "K",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 485,
+      "aa": "N",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 485,
+      "aa": "P",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 485,
+      "aa": "R",
+      "invivo_selected": true
+    },
+    {
+      "gene": "S",
+      "position": 485,
+      "aa": "T",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 486,
+      "aa": "A",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 486,
+      "aa": "C",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 486,
+      "aa": "D",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 486,
+      "aa": "E",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 486,
+      "aa": "G",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 486,
+      "aa": "H",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 486,
+      "aa": "I",
+      "invivo_selected": true
+    },
+    {
+      "gene": "S",
+      "position": 486,
+      "aa": "K",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 486,
+      "aa": "L",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 486,
+      "aa": "M",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 486,
+      "aa": "N",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 486,
+      "aa": "P",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 486,
+      "aa": "Q",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 486,
+      "aa": "R",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 486,
+      "aa": "S",
+      "invivo_selected": true
+    },
+    {
+      "gene": "S",
+      "position": 486,
+      "aa": "T",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 486,
+      "aa": "V",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 486,
+      "aa": "W",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 487,
+      "aa": "A",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 487,
+      "aa": "D",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 487,
+      "aa": "E",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 487,
+      "aa": "F",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 487,
+      "aa": "G",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 487,
+      "aa": "H",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 487,
+      "aa": "K",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 487,
+      "aa": "L",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 487,
+      "aa": "M",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 487,
+      "aa": "Q",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 487,
+      "aa": "R",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 487,
+      "aa": "S",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 487,
+      "aa": "T",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 487,
+      "aa": "Y",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 489,
+      "aa": "F",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 489,
+      "aa": "H",
+      "invivo_selected": true
+    },
+    {
+      "gene": "S",
+      "position": 489,
+      "aa": "I",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 489,
+      "aa": "L",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 489,
+      "aa": "M",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 489,
+      "aa": "Q",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 489,
+      "aa": "V",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 489,
+      "aa": "W",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 490,
+      "aa": "A",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 490,
+      "aa": "C",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 490,
+      "aa": "D",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 490,
+      "aa": "E",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 490,
+      "aa": "G",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 490,
+      "aa": "H",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 490,
+      "aa": "I",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 490,
+      "aa": "K",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 490,
+      "aa": "L",
+      "invivo_selected": true
+    },
+    {
+      "gene": "S",
+      "position": 490,
+      "aa": "M",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 490,
+      "aa": "N",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 490,
+      "aa": "P",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 490,
+      "aa": "Q",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 490,
+      "aa": "R",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 490,
+      "aa": "S",
+      "invivo_selected": true
+    },
+    {
+      "gene": "S",
+      "position": 490,
+      "aa": "T",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 490,
+      "aa": "V",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 490,
+      "aa": "Y",
+      "invivo_selected": true
+    },
+    {
+      "gene": "S",
+      "position": 492,
+      "aa": "N",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 493,
+      "aa": "A",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 493,
+      "aa": "C",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 493,
+      "aa": "D",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 493,
+      "aa": "E",
+      "invivo_selected": true
+    },
+    {
+      "gene": "S",
+      "position": 493,
+      "aa": "F",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 493,
+      "aa": "G",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 493,
+      "aa": "H",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 493,
+      "aa": "I",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 493,
+      "aa": "K",
+      "invivo_selected": true
+    },
+    {
+      "gene": "S",
+      "position": 493,
+      "aa": "L",
+      "invivo_selected": true
+    },
+    {
+      "gene": "S",
+      "position": 493,
+      "aa": "R",
+      "invivo_selected": true
+    },
+    {
+      "gene": "S",
+      "position": 493,
+      "aa": "S",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 493,
+      "aa": "T",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 493,
+      "aa": "V",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 493,
+      "aa": "W",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 493,
+      "aa": "Y",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 494,
+      "aa": "D",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 494,
+      "aa": "H",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 494,
+      "aa": "K",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 494,
+      "aa": "N",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 494,
+      "aa": "P",
+      "invivo_selected": true
+    },
+    {
+      "gene": "S",
+      "position": 494,
+      "aa": "R",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 494,
+      "aa": "W",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 494,
+      "aa": "Y",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 496,
+      "aa": "S",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 498,
+      "aa": "H",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 498,
+      "aa": "W",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 499,
+      "aa": "C",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 499,
+      "aa": "D",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 499,
+      "aa": "E",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 499,
+      "aa": "F",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 499,
+      "aa": "G",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 499,
+      "aa": "H",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 499,
+      "aa": "K",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 499,
+      "aa": "M",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 499,
+      "aa": "N",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 499,
+      "aa": "Q",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 499,
+      "aa": "R",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 499,
+      "aa": "S",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 499,
+      "aa": "T",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 499,
+      "aa": "W",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 499,
+      "aa": "Y",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 500,
+      "aa": "D",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 501,
+      "aa": "M",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 501,
+      "aa": "R",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 501,
+      "aa": "T",
+      "invivo_selected": true
+    },
+    {
+      "gene": "S",
+      "position": 501,
+      "aa": "W",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 501,
+      "aa": "Y",
+      "invivo_selected": true
+    },
+    {
+      "gene": "S",
+      "position": 504,
+      "aa": "C",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 504,
+      "aa": "D",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 504,
+      "aa": "F",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 504,
+      "aa": "H",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 504,
+      "aa": "I",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 504,
+      "aa": "K",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 504,
+      "aa": "L",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 504,
+      "aa": "M",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 504,
+      "aa": "N",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 504,
+      "aa": "P",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 504,
+      "aa": "Q",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 504,
+      "aa": "R",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 504,
+      "aa": "V",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 504,
+      "aa": "W",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 507,
+      "aa": "A",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 529,
+      "aa": "D",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 856,
+      "aa": "K",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 969,
+      "aa": "K",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 990,
+      "aa": "A",
+      "invivo_selected": false
+    },
+    {
+      "gene": "S",
+      "position": 1009,
+      "aa": "I",
+      "invivo_selected": false
+    }
+  ],
+  "_3CLPI": [
+    {
+      "gene": "_3CLpro",
+      "position": 15,
+      "aa": "S",
+      "invivo_selected": false
+    },
+    {
+      "gene": "_3CLpro",
+      "position": 21,
+      "aa": "I",
+      "invivo_selected": false
+    },
+    {
+      "gene": "_3CLpro",
+      "position": 45,
+      "aa": "I",
+      "invivo_selected": false
+    },
+    {
+      "gene": "_3CLpro",
+      "position": 48,
+      "aa": "Y",
+      "invivo_selected": false
+    },
+    {
+      "gene": "_3CLpro",
+      "position": 49,
+      "aa": "I",
+      "invivo_selected": false
+    },
+    {
+      "gene": "_3CLpro",
+      "position": 49,
+      "aa": "T",
+      "invivo_selected": false
+    },
+    {
+      "gene": "_3CLpro",
+      "position": 50,
+      "aa": "F",
+      "invivo_selected": false
+    },
+    {
+      "gene": "_3CLpro",
+      "position": 54,
+      "aa": "A",
+      "invivo_selected": false
+    },
+    {
+      "gene": "_3CLpro",
+      "position": 54,
+      "aa": "C",
+      "invivo_selected": false
+    },
+    {
+      "gene": "_3CLpro",
+      "position": 138,
+      "aa": "S",
+      "invivo_selected": false
+    },
+    {
+      "gene": "_3CLpro",
+      "position": 140,
+      "aa": "A",
+      "invivo_selected": false
+    },
+    {
+      "gene": "_3CLpro",
+      "position": 140,
+      "aa": "L",
+      "invivo_selected": false
+    },
+    {
+      "gene": "_3CLpro",
+      "position": 142,
+      "aa": "D",
+      "invivo_selected": false
+    },
+    {
+      "gene": "_3CLpro",
+      "position": 142,
+      "aa": "L",
+      "invivo_selected": false
+    },
+    {
+      "gene": "_3CLpro",
+      "position": 142,
+      "aa": "S",
+      "invivo_selected": false
+    },
+    {
+      "gene": "_3CLpro",
+      "position": 143,
+      "aa": "S",
+      "invivo_selected": false
+    },
+    {
+      "gene": "_3CLpro",
+      "position": 144,
+      "aa": "A",
+      "invivo_selected": false
+    },
+    {
+      "gene": "_3CLpro",
+      "position": 144,
+      "aa": "D",
+      "invivo_selected": false
+    },
+    {
+      "gene": "_3CLpro",
+      "position": 144,
+      "aa": "E",
+      "invivo_selected": false
+    },
+    {
+      "gene": "_3CLpro",
+      "position": 144,
+      "aa": "F",
+      "invivo_selected": false
+    },
+    {
+      "gene": "_3CLpro",
+      "position": 144,
+      "aa": "G",
+      "invivo_selected": false
+    },
+    {
+      "gene": "_3CLpro",
+      "position": 144,
+      "aa": "H",
+      "invivo_selected": false
+    },
+    {
+      "gene": "_3CLpro",
+      "position": 144,
+      "aa": "K",
+      "invivo_selected": false
+    },
+    {
+      "gene": "_3CLpro",
+      "position": 144,
+      "aa": "L",
+      "invivo_selected": false
+    },
+    {
+      "gene": "_3CLpro",
+      "position": 144,
+      "aa": "M",
+      "invivo_selected": false
+    },
+    {
+      "gene": "_3CLpro",
+      "position": 144,
+      "aa": "P",
+      "invivo_selected": false
+    },
+    {
+      "gene": "_3CLpro",
+      "position": 144,
+      "aa": "Q",
+      "invivo_selected": false
+    },
+    {
+      "gene": "_3CLpro",
+      "position": 144,
+      "aa": "R",
+      "invivo_selected": false
+    },
+    {
+      "gene": "_3CLpro",
+      "position": 144,
+      "aa": "T",
+      "invivo_selected": false
+    },
+    {
+      "gene": "_3CLpro",
+      "position": 144,
+      "aa": "V",
+      "invivo_selected": false
+    },
+    {
+      "gene": "_3CLpro",
+      "position": 144,
+      "aa": "W",
+      "invivo_selected": false
+    },
+    {
+      "gene": "_3CLpro",
+      "position": 144,
+      "aa": "Y",
+      "invivo_selected": false
+    },
+    {
+      "gene": "_3CLpro",
+      "position": 160,
+      "aa": "F",
+      "invivo_selected": false
+    },
+    {
+      "gene": "_3CLpro",
+      "position": 165,
+      "aa": "D",
+      "invivo_selected": false
+    },
+    {
+      "gene": "_3CLpro",
+      "position": 165,
+      "aa": "F",
+      "invivo_selected": false
+    },
+    {
+      "gene": "_3CLpro",
+      "position": 165,
+      "aa": "G",
+      "invivo_selected": false
+    },
+    {
+      "gene": "_3CLpro",
+      "position": 165,
+      "aa": "H",
+      "invivo_selected": false
+    },
+    {
+      "gene": "_3CLpro",
+      "position": 165,
+      "aa": "K",
+      "invivo_selected": false
+    },
+    {
+      "gene": "_3CLpro",
+      "position": 165,
+      "aa": "P",
+      "invivo_selected": false
+    },
+    {
+      "gene": "_3CLpro",
+      "position": 165,
+      "aa": "R",
+      "invivo_selected": false
+    },
+    {
+      "gene": "_3CLpro",
+      "position": 165,
+      "aa": "T",
+      "invivo_selected": false
+    },
+    {
+      "gene": "_3CLpro",
+      "position": 165,
+      "aa": "W",
+      "invivo_selected": false
+    },
+    {
+      "gene": "_3CLpro",
+      "position": 165,
+      "aa": "Y",
+      "invivo_selected": false
+    },
+    {
+      "gene": "_3CLpro",
+      "position": 166,
+      "aa": "A",
+      "invivo_selected": false
+    },
+    {
+      "gene": "_3CLpro",
+      "position": 166,
+      "aa": "G",
+      "invivo_selected": false
+    },
+    {
+      "gene": "_3CLpro",
+      "position": 166,
+      "aa": "H",
+      "invivo_selected": false
+    },
+    {
+      "gene": "_3CLpro",
+      "position": 166,
+      "aa": "I",
+      "invivo_selected": false
+    },
+    {
+      "gene": "_3CLpro",
+      "position": 166,
+      "aa": "K",
+      "invivo_selected": false
+    },
+    {
+      "gene": "_3CLpro",
+      "position": 166,
+      "aa": "L",
+      "invivo_selected": false
+    },
+    {
+      "gene": "_3CLpro",
+      "position": 166,
+      "aa": "M",
+      "invivo_selected": false
+    },
+    {
+      "gene": "_3CLpro",
+      "position": 166,
+      "aa": "Q",
+      "invivo_selected": false
+    },
+    {
+      "gene": "_3CLpro",
+      "position": 166,
+      "aa": "R",
+      "invivo_selected": false
+    },
+    {
+      "gene": "_3CLpro",
+      "position": 166,
+      "aa": "V",
+      "invivo_selected": true
+    },
+    {
+      "gene": "_3CLpro",
+      "position": 166,
+      "aa": "Y",
+      "invivo_selected": false
+    },
+    {
+      "gene": "_3CLpro",
+      "position": 167,
+      "aa": "F",
+      "invivo_selected": false
+    },
+    {
+      "gene": "_3CLpro",
+      "position": 168,
+      "aa": "del",
+      "invivo_selected": false
+    },
+    {
+      "gene": "_3CLpro",
+      "position": 172,
+      "aa": "A",
+      "invivo_selected": false
+    },
+    {
+      "gene": "_3CLpro",
+      "position": 172,
+      "aa": "C",
+      "invivo_selected": false
+    },
+    {
+      "gene": "_3CLpro",
+      "position": 172,
+      "aa": "D",
+      "invivo_selected": false
+    },
+    {
+      "gene": "_3CLpro",
+      "position": 172,
+      "aa": "E",
+      "invivo_selected": false
+    },
+    {
+      "gene": "_3CLpro",
+      "position": 172,
+      "aa": "F",
+      "invivo_selected": false
+    },
+    {
+      "gene": "_3CLpro",
+      "position": 172,
+      "aa": "G",
+      "invivo_selected": false
+    },
+    {
+      "gene": "_3CLpro",
+      "position": 172,
+      "aa": "I",
+      "invivo_selected": false
+    },
+    {
+      "gene": "_3CLpro",
+      "position": 172,
+      "aa": "K",
+      "invivo_selected": false
+    },
+    {
+      "gene": "_3CLpro",
+      "position": 172,
+      "aa": "L",
+      "invivo_selected": false
+    },
+    {
+      "gene": "_3CLpro",
+      "position": 172,
+      "aa": "M",
+      "invivo_selected": false
+    },
+    {
+      "gene": "_3CLpro",
+      "position": 172,
+      "aa": "N",
+      "invivo_selected": false
+    },
+    {
+      "gene": "_3CLpro",
+      "position": 172,
+      "aa": "Q",
+      "invivo_selected": false
+    },
+    {
+      "gene": "_3CLpro",
+      "position": 172,
+      "aa": "R",
+      "invivo_selected": false
+    },
+    {
+      "gene": "_3CLpro",
+      "position": 172,
+      "aa": "S",
+      "invivo_selected": false
+    },
+    {
+      "gene": "_3CLpro",
+      "position": 172,
+      "aa": "T",
+      "invivo_selected": false
+    },
+    {
+      "gene": "_3CLpro",
+      "position": 172,
+      "aa": "V",
+      "invivo_selected": false
+    },
+    {
+      "gene": "_3CLpro",
+      "position": 172,
+      "aa": "Y",
+      "invivo_selected": false
+    },
+    {
+      "gene": "_3CLpro",
+      "position": 173,
+      "aa": "T",
+      "invivo_selected": false
+    },
+    {
+      "gene": "_3CLpro",
+      "position": 173,
+      "aa": "V",
+      "invivo_selected": false
+    },
+    {
+      "gene": "_3CLpro",
+      "position": 186,
+      "aa": "G",
+      "invivo_selected": false
+    },
+    {
+      "gene": "_3CLpro",
+      "position": 188,
+      "aa": "S",
+      "invivo_selected": false
+    },
+    {
+      "gene": "_3CLpro",
+      "position": 189,
+      "aa": "I",
+      "invivo_selected": false
+    },
+    {
+      "gene": "_3CLpro",
+      "position": 189,
+      "aa": "K",
+      "invivo_selected": false
+    },
+    {
+      "gene": "_3CLpro",
+      "position": 190,
+      "aa": "I",
+      "invivo_selected": false
+    },
+    {
+      "gene": "_3CLpro",
+      "position": 191,
+      "aa": "T",
+      "invivo_selected": false
+    },
+    {
+      "gene": "_3CLpro",
+      "position": 191,
+      "aa": "V",
+      "invivo_selected": false
+    },
+    {
+      "gene": "_3CLpro",
+      "position": 192,
+      "aa": "A",
+      "invivo_selected": false
+    },
+    {
+      "gene": "_3CLpro",
+      "position": 192,
+      "aa": "C",
+      "invivo_selected": false
+    },
+    {
+      "gene": "_3CLpro",
+      "position": 192,
+      "aa": "D",
+      "invivo_selected": false
+    },
+    {
+      "gene": "_3CLpro",
+      "position": 192,
+      "aa": "E",
+      "invivo_selected": false
+    },
+    {
+      "gene": "_3CLpro",
+      "position": 192,
+      "aa": "F",
+      "invivo_selected": false
+    },
+    {
+      "gene": "_3CLpro",
+      "position": 192,
+      "aa": "G",
+      "invivo_selected": false
+    },
+    {
+      "gene": "_3CLpro",
+      "position": 192,
+      "aa": "H",
+      "invivo_selected": false
+    },
+    {
+      "gene": "_3CLpro",
+      "position": 192,
+      "aa": "I",
+      "invivo_selected": false
+    },
+    {
+      "gene": "_3CLpro",
+      "position": 192,
+      "aa": "K",
+      "invivo_selected": false
+    },
+    {
+      "gene": "_3CLpro",
+      "position": 192,
+      "aa": "L",
+      "invivo_selected": false
+    },
+    {
+      "gene": "_3CLpro",
+      "position": 192,
+      "aa": "N",
+      "invivo_selected": false
+    },
+    {
+      "gene": "_3CLpro",
+      "position": 192,
+      "aa": "P",
+      "invivo_selected": false
+    },
+    {
+      "gene": "_3CLpro",
+      "position": 192,
+      "aa": "R",
+      "invivo_selected": false
+    },
+    {
+      "gene": "_3CLpro",
+      "position": 192,
+      "aa": "S",
+      "invivo_selected": false
+    },
+    {
+      "gene": "_3CLpro",
+      "position": 192,
+      "aa": "T",
+      "invivo_selected": false
+    },
+    {
+      "gene": "_3CLpro",
+      "position": 192,
+      "aa": "V",
+      "invivo_selected": false
+    },
+    {
+      "gene": "_3CLpro",
+      "position": 192,
+      "aa": "W",
+      "invivo_selected": false
+    },
+    {
+      "gene": "_3CLpro",
+      "position": 192,
+      "aa": "Y",
+      "invivo_selected": false
+    },
+    {
+      "gene": "_3CLpro",
+      "position": 194,
+      "aa": "S",
+      "invivo_selected": false
+    },
+    {
+      "gene": "_3CLpro",
+      "position": 248,
+      "aa": "E",
+      "invivo_selected": false
+    },
+    {
+      "gene": "_3CLpro",
+      "position": 252,
+      "aa": "L",
+      "invivo_selected": false
+    },
+    {
+      "gene": "_3CLpro",
+      "position": 304,
+      "aa": "I",
+      "invivo_selected": false
+    },
+    {
+      "gene": "_3CLpro",
+      "position": 305,
+      "aa": "L",
+      "invivo_selected": false
+    }
+  ],
+  "RdRPI": [
+    {
+      "gene": "RdRP",
+      "position": 285,
+      "aa": "C",
+      "invivo_selected": true
+    },
+    {
+      "gene": "RdRP",
+      "position": 449,
+      "aa": "V",
+      "invivo_selected": true
+    },
+    {
+      "gene": "RdRP",
+      "position": 484,
+      "aa": "Y",
+      "invivo_selected": true
+    },
+    {
+      "gene": "RdRP",
+      "position": 557,
+      "aa": "L",
+      "invivo_selected": false
+    },
+    {
+      "gene": "RdRP",
+      "position": 759,
+      "aa": "A",
+      "invivo_selected": false
+    },
+    {
+      "gene": "RdRP",
+      "position": 792,
+      "aa": "I",
+      "invivo_selected": true
+    },
+    {
+      "gene": "RdRP",
+      "position": 796,
+      "aa": "G",
+      "invivo_selected": false
+    },
+    {
+      "gene": "RdRP",
+      "position": 799,
+      "aa": "F",
+      "invivo_selected": false
+    },
+    {
+      "gene": "RdRP",
+      "position": 799,
+      "aa": "R",
+      "invivo_selected": false
+    },
+    {
+      "gene": "RdRP",
+      "position": 802,
+      "aa": "A",
+      "invivo_selected": false
+    },
+    {
+      "gene": "RdRP",
+      "position": 802,
+      "aa": "D",
+      "invivo_selected": true
+    },
+    {
+      "gene": "RdRP",
+      "position": 924,
+      "aa": "R",
+      "invivo_selected": true
+    }
+  ]
+}

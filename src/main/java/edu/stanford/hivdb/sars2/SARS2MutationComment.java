@@ -1,13 +1,5 @@
 package edu.stanford.hivdb.sars2;
 
-import java.io.IOException;
-import java.io.InputStream;
-import java.io.InputStreamReader;
-import java.net.URI;
-import java.net.http.HttpClient;
-import java.net.http.HttpRequest;
-import java.net.http.HttpResponse;
-import java.nio.charset.StandardCharsets;
 import java.util.ArrayList;
 import java.util.Collection;
 import java.util.Collections;
@@ -17,7 +9,6 @@ import java.util.Map;
 import java.util.SortedSet;
 import java.util.TreeSet;
 import java.util.stream.Collectors;
-import java.util.zip.GZIPInputStream;
 
 import com.google.gson.reflect.TypeToken;
 
@@ -29,7 +20,10 @@ import edu.stanford.hivdb.viruses.Gene;
 public class SARS2MutationComment {
 
 	public final static SARS2 sars2 = SARS2.getInstance();
-	public final static String URL_PREFIX = "https://s3-us-west-2.amazonaws.com/cms.hivdb.org/chiro-prod/downloads/mutation-comments/";
+	/** A URL, or the path of a resource for the tests */
+	public final static String URL_PREFIX = System.getProperty(
+		"sars2.mutationCommentsPrefix",
+		"https://s3-us-west-2.amazonaws.com/cms.hivdb.org/chiro-prod/downloads/mutation-comments/");
 	public static Map<String, List<SARS2MutationComment>> singletons = new HashMap<>();
 	
 	public static class SARS2BoundMutationComment {
@@ -68,27 +62,9 @@ public class SARS2MutationComment {
 	
 	private static List<SARS2MutationComment> getInstances(String cmtVersion) {
 		if (!singletons.containsKey(cmtVersion)) {
-			HttpResponse<InputStream> response;
-			Map<String, Object> results;
-			try (
-				HttpClient client = HttpClient.newBuilder()
-					.followRedirects(HttpClient.Redirect.NORMAL)
-					.build()
-			) {
-				response = client.send(
-					HttpRequest.newBuilder(URI.create(URL_PREFIX + cmtVersion + ".json")).build(),
-					HttpResponse.BodyHandlers.ofInputStream());
-				InputStream body = response.body();
-				// The files are stored compressed; HttpClient doesn't decode them
-				if (response.headers().firstValue("Content-Encoding").orElse("").equals("gzip")) {
-					body = new GZIPInputStream(body);
-				}
-				results = Json.loads(
-					new InputStreamReader(body, StandardCharsets.UTF_8),
-					new TypeToken<Map<String, Object>>() {});
-			} catch (IOException | InterruptedException e) {
-				throw new RuntimeException(e);
-			}
+			Map<String, Object> results = Json.loads(
+				SARS2DataLoader.loadResource(URL_PREFIX + cmtVersion + ".json"),
+				new TypeToken<Map<String, Object>>() {});
 			cmtVersion = (String) results.get("version");
 			List<?> payload = (List<?>) results.get("payload");
 			List<SARS2MutationComment> commentObjs = new ArrayList<>();

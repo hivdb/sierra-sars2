@@ -1,0 +1,273 @@
+{
+  "data": {
+    "currentVersion": {
+      "text": "Stanford-SARS2_0.2",
+      "display": "Stanford-SARS2 0.2",
+      "family": "Stanford-SARS2",
+      "version": "0.2",
+      "strain": null,
+      "publishDate": "2020-10-14"
+    },
+    "currentProgramVersion": {
+      "text": "3.0.5a1",
+      "publishDate": "2020-06-11"
+    },
+    "genes": [
+      {
+        "name": "nsp1"
+      },
+      {
+        "name": "nsp2"
+      },
+      {
+        "name": "PLpro"
+      },
+      {
+        "name": "nsp4"
+      },
+      {
+        "name": "_3CLpro"
+      },
+      {
+        "name": "nsp6"
+      },
+      {
+        "name": "nsp7"
+      },
+      {
+        "name": "nsp8"
+      },
+      {
+        "name": "nsp9"
+      },
+      {
+        "name": "nsp10"
+      },
+      {
+        "name": "RdRP"
+      },
+      {
+        "name": "nsp13"
+      },
+      {
+        "name": "nsp14"
+      },
+      {
+        "name": "nsp15"
+      },
+      {
+        "name": "nsp16"
+      },
+      {
+        "name": "S"
+      },
+      {
+        "name": "ORF3a"
+      },
+      {
+        "name": "E"
+      },
+      {
+        "name": "M"
+      },
+      {
+        "name": "ORF6"
+      },
+      {
+        "name": "ORF7a"
+      },
+      {
+        "name": "ORF7b"
+      },
+      {
+        "name": "ORF8"
+      },
+      {
+        "name": "N"
+      },
+      {
+        "name": "ORF10"
+      }
+    ],
+    "mutationPrevalenceSubtypes": [],
+    "antibodies": [
+      {
+        "abbrName": "ADI",
+        "antibodyClass": null,
+        "availability": "Phase 3",
+        "name": "Adintrevimab",
+        "priority": 51,
+        "synonyms": [
+          "ADG20",
+          "ADG-2"
+        ],
+        "target": null,
+        "visibility": true
+      },
+      {
+        "abbrName": "AMU",
+        "antibodyClass": "RBM Class I",
+        "availability": "CN-Approved",
+        "name": "Amubarvimab",
+        "priority": 10,
+        "synonyms": [
+          "BRII-196",
+          "P2C-1F11"
+        ],
+        "target": "RBD",
+        "visibility": true
+      },
+      {
+        "abbrName": "BAM",
+        "antibodyClass": "RBM Class II",
+        "availability": "EUA",
+        "name": "Bamlanivimab",
+        "priority": 1,
+        "synonyms": [
+          "LY-CoV555",
+          "LY3819253"
+        ],
+        "target": "RBD",
+        "visibility": true
+      },
+      {
+        "abbrName": "BEB",
+        "antibodyClass": "RBM Class II",
+        "availability": "EUA",
+        "name": "Bebtelovimab",
+        "priority": 8,
+        "synonyms": [
+          "LY-CoV1404",
+          "LY3853113"
+        ],
+        "target": "RBD",
+        "visibility": true
+      },
+      {
+        "abbrName": null,
+        "antibodyClass": "RBD Core Cluster I",
+        "availability": "Phase 2/3",
+        "name": "C135",
+        "priority": 53,
+        "synonyms": [],
+        "target": "RBD",
+        "visibility": true
+      },
+      {
+        "abbrName": null,
+        "antibodyClass": "RBM Class III",
+        "availability": "Phase 2/3",
+        "name": "C144",
+        "priority": 54,
+        "synonyms": [],
+        "target": "RBD",
+        "visibility": true
+      },
+      {
+        "abbrName": "CAS",
+        "antibodyClass": "RBM Class I",
+        "availability": "EUA",
+        "name": "Casirivimab",
+        "priority": 3,
+        "synonyms": [
+          "REGN10933"
+        ],
+        "target": "RBD",
+        "visibility": true
+      },
+      {
+        "abbrName": "CIL",
+        "antibodyClass": "RBM Class II",
+        "availability": "EUA",
+        "name": "Cilgavimab",
+        "priority": 5,
+        "synonyms": [
+          "COV2-2130",
+          "AZD1061"
+        ],
+        "target": "RBD",
+        "visibility": true
+      },
+      {
+        "abbrName": "ETE",
+        "antibodyClass": "RBM Class I",
+        "availability": "EUA",
+        "name": "Etesevimab",
+        "priority": 2,
+        "synonyms": [
+          "CB6",
+          "JS-016",
+          "LY-CoV016",
+          "LY3832479"
+        ],
+        "target": "RBD",
+        "visibility": true
+      },
+      {
+        "abbrName": "IMD",
+        "antibodyClass": "RBD Core Cluster I",
+        "availability": "EUA",
+        "name": "Imdevimab",
+        "priority": 4,
+        "synonyms": [
+          "REGN10987"
+        ],
+        "target": "RBD",
+        "visibility": true
+      },
+      {
+        "abbrName": "REG",
+        "antibodyClass": "RBM Class I",
+        "availability": "KR-Approved",
+        "name": "Regdanvimab",
+        "priority": 9,
+        "synonyms": [
+          "CT-P59"
+        ],
+        "target": "RBD",
+        "visibility": true
+      },
+      {
+        "abbrName": "ROM",
+        "antibodyClass": null,
+        "availability": "CN-Approved",
+        "name": "Romlusevimab",
+        "priority": 11,
+        "synonyms": [
+          "BRII-198",
+          "P2B-1G5"
+        ],
+        "target": null,
+        "visibility": true
+      },
+      {
+        "abbrName": "SOT",
+        "antibodyClass": "RBD Core Cluster I",
+        "availability": "EUA",
+        "name": "Sotrovimab",
+        "priority": 7,
+        "synonyms": [
+          "GSK4182136",
+          "S309",
+          "Vir-7831"
+        ],
+        "target": "RBD",
+        "visibility": true
+      },
+      {
+        "abbrName": "TIX",
+        "antibodyClass": "RBM Class I",
+        "availability": "EUA",
+        "name": "Tixagevimab",
+        "priority": 6,
+        "synonyms": [
+          "COV2-2196",
+          "AZD8895"
+        ],
+        "target": "RBD",
+        "visibility": true
+      }
+    ],
+    "drdbLastUpdate": "2022-03-28T23:09:00+00:00"
+  }
+}

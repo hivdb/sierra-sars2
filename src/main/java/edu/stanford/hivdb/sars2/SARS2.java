@@ -54,7 +54,10 @@ public class SARS2 implements Virus<SARS2> {
 	private static final String GENES_RESPATH = "genes.json";
 	private static final String DRUG_CLASSES_RESPATH = "drug-classes.json";
 	private static final String DRUGS_RESPATH = "drugs.json";
-	private static final String DRMS_RESPATH = "https://s3-us-west-2.amazonaws.com/cms.hivdb.org/chiro-prod/downloads/resistance-mutations/latest.json";
+	// the tests use a fixed copy, because the latest DRMs change
+	private static final String DRMS_RESPATH = System.getProperty(
+		"sars2.drmsResource",
+		"https://s3-us-west-2.amazonaws.com/cms.hivdb.org/chiro-prod/downloads/resistance-mutations/latest.json");
 	private static final String SDRMS_RESPATH = "sdrms.json";
 	private static final String TSMS_RESPATH = "tsms.json";
 	private static final String APOBECS_RESPATH = "apobecs/apobecs.json";

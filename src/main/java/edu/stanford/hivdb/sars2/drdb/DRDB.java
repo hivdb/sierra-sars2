@@ -39,7 +39,9 @@ public class DRDB {
 	private static final String COVID_DRDB_RESURL_PREFIX;
 	
 	static {
-		COVID_DRDB_RESURL_PREFIX = "https://s3-us-west-2.amazonaws.com/cms.hivdb.org/covid-drdb";
+		// the tests use a reduced copy of a database in their resources
+		COVID_DRDB_RESURL_PREFIX = System.getProperty(
+			"sars2.drdbPrefix", "https://s3-us-west-2.amazonaws.com/cms.hivdb.org/covid-drdb");
 	}
 
 	private static final Map<String, DRDB> singletons = Collections.synchronizedMap(new LRUMap<String, DRDB>(MAX_ENTRIES));
@@ -82,18 +84,8 @@ public class DRDB {
 			targetDir.mkdirs();
 		}
     File targetFile = new File("/tmp/drdb-payload/" + FilenameUtils.getName(resourcePath));
-		try {
-			URL url = new URL(resourcePath);
-			HttpURLConnection conn = (HttpURLConnection) url.openConnection();
-			conn.setRequestProperty("Accept-Encoding", "gzip, deflate");
-			InputStream dbStream;
-      if ("gzip".equals(conn.getContentEncoding())) {
-         dbStream = new GZIPInputStream(conn.getInputStream());
-      }
-      else {
-         dbStream = conn.getInputStream();
-      }
-      Files.copy(dbStream, targetFile.toPath(), StandardCopyOption.REPLACE_EXISTING);
+		try (InputStream dbStream = openDatabase(resourcePath)) {
+			Files.copy(dbStream, targetFile.toPath(), StandardCopyOption.REPLACE_EXISTING);
 		} catch (IOException e) {
 			throw new RuntimeException(e);
 		}
@@ -105,6 +97,23 @@ public class DRDB {
 		}
 	}
 	
+	/** Opens a database from S3, or from the resources (gzipped) in the tests */
+	private static InputStream openDatabase(String resourcePath) throws IOException {
+		if (!resourcePath.startsWith("https://")) {
+			InputStream stream = DRDB.class.getClassLoader().getResourceAsStream(resourcePath + ".gz");
+			if (stream == null) {
+				throw new IOException("No such resource: " + resourcePath + ".gz");
+			}
+			return new GZIPInputStream(stream);
+		}
+		HttpURLConnection conn = (HttpURLConnection) new URL(resourcePath).openConnection();
+		conn.setRequestProperty("Accept-Encoding", "gzip, deflate");
+		if ("gzip".equals(conn.getContentEncoding())) {
+			return new GZIPInputStream(conn.getInputStream());
+		}
+		return conn.getInputStream();
+	}
+
 	protected <T> List<T> queryAll(String sql, Function<ResultSet, T> processor) {
 		try (
 			Statement stmt = conn.createStatement();

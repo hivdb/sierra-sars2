@@ -44,3 +44,12 @@ dependencies {
     testImplementation 'junit:junit:4.13.2'
     testImplementation testFixtures(project(':sierra-graphql'))
 }
+
+test {
+    useJUnit()
+    // the tests don't need postalign, minimap2 or S3; see src/test/postalign/replay.sh
+    environment 'POSTALIGN_PROGRAM', file('src/test/postalign/replay.sh')
+    systemProperty 'sars2.drmsResource', 'testdata/drms.json'
+    systemProperty 'sars2.drdbPrefix', 'testdata/drdb'
+    systemProperty 'sars2.mutationCommentsPrefix', 'testdata/mutation-comments/'
+}
