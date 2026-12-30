@@ -1,0 +1,336 @@
+extend type Root {
+  "List of all antibodies."
+  antibodies(
+    "The version of DRDB to be used by this query. A full list of DRDB versions can be found here: https://github.com/hivdb/chiro-cms/tree/master/downloads/covid-drdb"
+    drdbVersion: String!
+    "Also fetch antibodies that are not available in trial/treatment."
+    fetchAll: Boolean = false
+  ): [AntibodyObject]
+  "The last update time of Covid-DRDB."
+  drdbLastUpdate(
+    "The version of DRDB to be used by this query. A full list of DRDB versions can be found here: https://github.com/hivdb/chiro-cms/tree/master/downloads/covid-drdb"
+    drdbVersion: String!
+  ): String
+  "Purge server-side cached objects."
+  purgeCache: Boolean
+}
+
+extend type Viewer {
+  "List of all antibodies."
+  antibodies(
+    "The version of DRDB to be used by this query. A full list of DRDB versions can be found here: https://github.com/hivdb/chiro-cms/tree/master/downloads/covid-drdb"
+    drdbVersion: String!
+    "Also fetch antibodies that are not available in trial/treatment."
+    fetchAll: Boolean = false
+  ): [AntibodyObject]
+  "The last update time of Covid-DRDB."
+  drdbLastUpdate(
+    "The version of DRDB to be used by this query. A full list of DRDB versions can be found here: https://github.com/hivdb/chiro-cms/tree/master/downloads/covid-drdb"
+    drdbVersion: String!
+  ): String
+  "Purge server-side cached objects."
+  purgeCache: Boolean
+}
+
+extend type SequenceAnalysis {
+  "Susceptibility summary for antibodies linked to this sequence/mutation set."
+  antibodySuscSummary(
+    "The version of DRDB to be used by this query. A full list of DRDB versions can be found here: https://github.com/hivdb/chiro-cms/tree/master/downloads/covid-drdb"
+    drdbVersion: String!
+  ): SuscSummary
+  "Susceptibility summary for convalescent plasma linked to this sequence/mutation set."
+  convPlasmaSuscSummary(
+    "The version of DRDB to be used by this query. A full list of DRDB versions can be found here: https://github.com/hivdb/chiro-cms/tree/master/downloads/covid-drdb"
+    drdbVersion: String!
+  ): SuscSummary
+  "SARS-CoV-2 Mutation comments."
+  mutationComments(
+    "The version of mutation comments to be used by this query. A full list of `cmtVersion`s can be found here: https://github.com/hivdb/chiro-cms/tree/master/downloads/mutation-comments"
+    cmtVersion: String!
+  ): [SARS2BoundMutationComment]
+  "Pangolin lineage result for this sequence."
+  pangolin(
+    "True to await for the Pangolin software to return a PANGO lineage (slow)"
+    syncFetch: Boolean = false
+  ): PangolinObject
+  "Susceptibility summary for vaccine-recipient plasma linked to this sequence/mutation set."
+  vaccPlasmaSuscSummary(
+    "The version of DRDB to be used by this query. A full list of DRDB versions can be found here: https://github.com/hivdb/chiro-cms/tree/master/downloads/covid-drdb"
+    drdbVersion: String!
+  ): SuscSummary
+}
+
+extend type SequenceReadsAnalysis {
+  "Susceptibility summary for antibodies linked to this sequence/mutation set."
+  antibodySuscSummary(
+    "The version of DRDB to be used by this query. A full list of DRDB versions can be found here: https://github.com/hivdb/chiro-cms/tree/master/downloads/covid-drdb"
+    drdbVersion: String!
+  ): SuscSummary
+  "Susceptibility summary for convalescent plasma linked to this sequence/mutation set."
+  convPlasmaSuscSummary(
+    "The version of DRDB to be used by this query. A full list of DRDB versions can be found here: https://github.com/hivdb/chiro-cms/tree/master/downloads/covid-drdb"
+    drdbVersion: String!
+  ): SuscSummary
+  "SARS-CoV-2 Mutation comments."
+  mutationComments(
+    "The version of mutation comments to be used by this query. A full list of `cmtVersion`s can be found here: https://github.com/hivdb/chiro-cms/tree/master/downloads/mutation-comments"
+    cmtVersion: String!
+  ): [SARS2BoundMutationComment]
+  "Pangolin lineage result for this sequence."
+  pangolin(
+    "True to await for the Pangolin software to return a PANGO lineage (slow)"
+    syncFetch: Boolean = false
+  ): PangolinObject
+  "Susceptibility summary for vaccine-recipient plasma linked to this sequence/mutation set."
+  vaccPlasmaSuscSummary(
+    "The version of DRDB to be used by this query. A full list of DRDB versions can be found here: https://github.com/hivdb/chiro-cms/tree/master/downloads/covid-drdb"
+    drdbVersion: String!
+  ): SuscSummary
+}
+
+extend type MutationsAnalysis {
+  "Susceptibility summary for antibodies linked to this sequence/mutation set."
+  antibodySuscSummary(
+    "The version of DRDB to be used by this query. A full list of DRDB versions can be found here: https://github.com/hivdb/chiro-cms/tree/master/downloads/covid-drdb"
+    drdbVersion: String!
+  ): SuscSummary
+  "Susceptibility summary for convalescent plasma linked to this sequence/mutation set."
+  convPlasmaSuscSummary(
+    "The version of DRDB to be used by this query. A full list of DRDB versions can be found here: https://github.com/hivdb/chiro-cms/tree/master/downloads/covid-drdb"
+    drdbVersion: String!
+  ): SuscSummary
+  "SARS-CoV-2 Mutation comments."
+  mutationComments(
+    "The version of mutation comments to be used by this query. A full list of `cmtVersion`s can be found here: https://github.com/hivdb/chiro-cms/tree/master/downloads/mutation-comments"
+    cmtVersion: String!
+  ): [SARS2BoundMutationComment]
+  "Susceptibility summary for vaccine-recipient plasma linked to this sequence/mutation set."
+  vaccPlasmaSuscSummary(
+    "The version of DRDB to be used by this query. A full list of DRDB versions can be found here: https://github.com/hivdb/chiro-cms/tree/master/downloads/covid-drdb"
+    drdbVersion: String!
+  ): SuscSummary
+}
+
+"Root susceptibility summary."
+type SuscSummary {
+  "Group antibody/antibody combination (only available for `itemsByAntibodies`)"
+  antibodies: [AntibodyObject]
+  "Total number of experiments in this group."
+  cumulativeCount: Int
+  "Descriptive statistics of cumulative fold changes."
+  cumulativeFold: DescriptiveStatistics
+  "Display order of `itemsByVariantOrMutations`. 0 = display by default; 1 = collapsed by default."
+  displayOrder: Int
+  "Isolates matched the query mutation set (only available for `itemsByMutations`)."
+  hitIsolates: [IsolateObject]
+  "Type of how perfectly the query mutations matches isolate mutations. Valid value: `EQUAL`, `DRM_EQUAL`, `SUPERSET`, `SUBSET`, and `OVERLAP`."
+  isolateMatchType: String
+  "List of all susc results"
+  items: [SuscResultObject]
+  "Susceptibility summary by antibody."
+  itemsByAntibody: [SuscSummary]
+  "Susceptibility summary by key mutations."
+  itemsByMutations: [SuscSummary]
+  "Susceptibility summary by resistance level."
+  itemsByResistLevel: [SuscSummary]
+  "Susceptibility summary by vaccine."
+  itemsByVaccine: [SuscSummary]
+  "Susceptibility summary by key mutations."
+  itemsByVariantOrMutations: [SuscSummary]
+  "Last update of the database."
+  lastUpdate: String
+  "Isolate mutations (only available for `itemsByMutations` and `itemsByVariantOrMutations`)"
+  mutations(
+    "List of possible mutation strings that should be included in this query if presented. Gene need to be prepend if the gene is not able to be inferred from the context."
+    customList: [String]
+    "Specify a drug class for filtering the mutation set."
+    drugClass: DrugClassEnum
+    "List of filter options for the mutation set."
+    filterOptions: [MutationSetFilterOption]
+    "Specify a mutation type for filtering the mutation set."
+    mutationType: MutationType
+  ): [Mutation]
+  "Total number of additional/missing DRMs. D614G and ranged deletions are properly handled."
+  numDiffDRMs: Int
+  "Total number of additional/missing mutations. D614G and ranged deletions are properly handled."
+  numDiffMutations: Int
+  "Data source references."
+  references: [ArticleObject]
+  "Resistance level (only available for `itemsByResistLevel`)"
+  resistanceLevel: String
+  "Vaccine name (only available for `itemsByVaccine`)"
+  vaccineName: String
+  "Vaccine priority (only available for `itemsByVaccine`)"
+  vaccinePriority: Int
+  "Vaccine type (only available for `itemsByVaccine`)"
+  vaccineType: String
+  "Variant (only available for `itemsByVariantOrMutations`)"
+  variant: VariantObject
+  "For `itemsByVariantOrMutations`, if a named variant is available, this field list mutations that only present in this variant; otherwise returns null"
+  variantExtraMutations(
+    "List of possible mutation strings that should be included in this query if presented. Gene need to be prepend if the gene is not able to be inferred from the context."
+    customList: [String]
+    "Specify a drug class for filtering the mutation set."
+    drugClass: DrugClassEnum
+    "List of filter options for the mutation set."
+    filterOptions: [MutationSetFilterOption]
+    "Specify a mutation type for filtering the mutation set."
+    mutationType: MutationType
+  ): [Mutation]
+  "For `itemsByVariantOrMutations`, if a named variant is available, this field list mutations that present in both input mutations/sequence/sequence reads and this variant; otherwise returns null"
+  variantMatchingMutations(
+    "List of possible mutation strings that should be included in this query if presented. Gene need to be prepend if the gene is not able to be inferred from the context."
+    customList: [String]
+    "Specify a drug class for filtering the mutation set."
+    drugClass: DrugClassEnum
+    "List of filter options for the mutation set."
+    filterOptions: [MutationSetFilterOption]
+    "Specify a mutation type for filtering the mutation set."
+    mutationType: MutationType
+  ): [Mutation]
+  "For `itemsByVariantOrMutations`, if a named variant is available, this field list mutations that only present in input mutations/sequence/sequence reads; otherwise returns null"
+  variantMissingMutations(
+    "List of possible mutation strings that should be included in this query if presented. Gene need to be prepend if the gene is not able to be inferred from the context."
+    customList: [String]
+    "Specify a drug class for filtering the mutation set."
+    drugClass: DrugClassEnum
+    "List of filter options for the mutation set."
+    filterOptions: [MutationSetFilterOption]
+    "Specify a mutation type for filtering the mutation set."
+    mutationType: MutationType
+  ): [Mutation]
+}
+
+"Object for general susceptibility result"
+type SuscResultObject {
+  "Indicate if the test was against psuedovirus or authentic virus."
+  assayName: String
+  "The control isolate of the susceptibility testing."
+  controlIsolate: IsolateObject
+  "When `cumulativeCount` is greater than 1, this susceptibility data is aggregated from `cumulativeCount` experiments; in this case, the `fold` is the median value (if `foldCmp` is \"=\" or \"~\"), or the range  (if `foldCmp` is \">\" or \"<\")."
+  cumulativeCount: Int
+  "Fold change: defined as the IC50 (IC80/IC90 if IC50 is not avaiable) number of experimental isolate divided by the control isolate."
+  fold: Float
+  "Indicate if the `fold` is precise or a range."
+  foldCmp: String
+  "When value is provided, the treatment has no effect on control isolate or experimental isolate."
+  ineffective: String
+  "The experimental isolate of the susceptibility testing."
+  isolate: IsolateObject
+  "Data source reference."
+  reference: ArticleObject
+  "Resistance level calculated by `fold` and `foldCmp`. TODO: add formulas."
+  resistanceLevel: String
+  "Treatment free text name."
+  rxName: String
+  "Data source section(s) from the reference."
+  section: String
+}
+
+"Isolate object"
+type IsolateObject {
+  "Isolate mutations."
+  mutations(
+    "List of possible mutation strings that should be included in this query if presented. Gene need to be prepend if the gene is not able to be inferred from the context."
+    customList: [String]
+    "Specify a drug class for filtering the mutation set."
+    drugClass: DrugClassEnum
+    "List of filter options for the mutation set."
+    filterOptions: [MutationSetFilterOption]
+    "Specify a mutation type for filtering the mutation set."
+    mutationType: MutationType
+  ): [Mutation]
+  "Isolate name."
+  name: String
+  "Variant name."
+  variantName: String
+}
+
+"Variant object"
+type VariantObject {
+  "Should this variant be treated as a wild type"
+  asWildtype: Boolean
+  "Variant name."
+  name: String
+}
+
+"Antibody object"
+type AntibodyObject {
+  "Antibody abbreviation name."
+  abbrName: String
+  "Antibody class by structure."
+  antibodyClass: String
+  "Antibody availability."
+  availability: String
+  "Antibody name."
+  name: String
+  "Antibody sorting order."
+  priority: Int
+  "Antibody synonym names."
+  synonyms: [String]
+  "Antibody target by structure."
+  target: String
+  "Antibody visibility for summary tables."
+  visibility: Boolean
+}
+
+"Article object"
+type ArticleObject {
+  "Article DOI."
+  DOI: String
+  "Reference URL. Provided when DOI is unavailable."
+  URL: String
+  "Article first author."
+  firstAuthor: String
+  "Reference unique identifier provided by COVDB."
+  refName: String
+  "Article publication year."
+  year: Int
+}
+
+"SARS-CoV-2 mutation comments"
+type SARS2BoundMutationComment {
+  "Comment text."
+  comment: String
+  "Distinct genes of muatations matched this comment."
+  triggeredGenes: [Gene]
+  "Mutations matched this comment."
+  triggeredMutations(
+    "List of possible mutation strings that should be included in this query if presented. Gene need to be prepend if the gene is not able to be inferred from the context."
+    customList: [String]
+    "Specify a drug class for filtering the mutation set."
+    drugClass: DrugClassEnum
+    "List of filter options for the mutation set."
+    filterOptions: [MutationSetFilterOption]
+    "Specify a mutation type for filtering the mutation set."
+    mutationType: MutationType
+  ): [Mutation]
+  "Comment version."
+  version: String
+}
+
+"Object for Pangolin Lineage report"
+type PangolinObject {
+  "The pangolin-runner returns results asynchronically. This URI is provided for the client to retrieve the results later."
+  asyncResultsURI: String
+  "The latest version of Pangolin / PangoLEARN on our server."
+  latestVersion: String
+  "Lineage result reported by Pangolin."
+  lineage: String
+  "A flag indicates if the results are loaded. When this argument is false, client can instead load the results from `asyncResultsURI`."
+  loaded: Boolean
+  "Pangolin note."
+  note: String
+  "Pangolin probability."
+  probability: Float
+  "The timestamp when this report was generated."
+  reportTimestamp: String
+  "SHA-512 hashed string for the input sequence."
+  runHash: String
+  "Pangolin status."
+  status: String
+  "Hashed sequence name (SHA-512)."
+  taxon: String
+  "The version of Pangolin / PangoLEARN for this report (usually the same as `latestVersion`)."
+  version: String
+}

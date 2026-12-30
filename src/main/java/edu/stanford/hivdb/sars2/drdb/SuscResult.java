@@ -2,6 +2,7 @@ package edu.stanford.hivdb.sars2.drdb;
 
 import java.util.ArrayList;
 import java.util.HashMap;
+import java.util.LinkedHashMap;
 import java.util.List;
 import java.util.Map;
 import java.util.Map.Entry;
@@ -74,7 +75,7 @@ public abstract class SuscResult {
 		Map<Mutation<SARS2>, List<SuscResult>> tree,
 		MutationSet<SARS2> queryMuts
 	) {
-		Map<SuscResult, Integer> counter = new HashMap<>();
+		Map<SuscResult, Integer> counter = new LinkedHashMap<>();
 		Map<SuscResult, Integer> resistMutsCounter = new HashMap<>();
 		Set<Mutation<SARS2>> splittedQueryMuts = queryMuts.getSplitted();
 		int numQueryMuts = splittedQueryMuts.size(); 

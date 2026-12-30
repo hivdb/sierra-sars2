@@ -2,17 +2,17 @@ package edu.stanford.hivdb.sars2;
 
 import static org.junit.Assert.*;
 
-import java.io.InputStream;
+import java.io.IOException;
 import java.io.InputStreamReader;
+import java.io.Reader;
+import java.net.URI;
+import java.nio.charset.StandardCharsets;
 import java.util.Map;
 
 import org.apache.commons.codec.digest.DigestUtils;
 import org.junit.Test;
 
 import com.google.gson.reflect.TypeToken;
-import com.mashape.unirest.http.HttpResponse;
-import com.mashape.unirest.http.Unirest;
-import com.mashape.unirest.http.exceptions.UnirestException;
 
 import edu.stanford.hivdb.sequences.Sequence;
 import edu.stanford.hivdb.utilities.Json;
@@ -21,7 +21,7 @@ import software.amazon.awssdk.services.s3.model.DeleteObjectRequest;
 public class PangolinLambdaTest {
 
 	@Test
-	public void testIssueSeq() throws UnirestException {
+	public void testIssueSeq() throws IOException {
 		// clean up cache
 		DeleteObjectRequest request = (
 			DeleteObjectRequest.builder()
@@ -41,8 +41,10 @@ public class PangolinLambdaTest {
 		assertEquals(DigestUtils.sha512Hex("ACGTACGT"), pango.getTaxon());
 		assertEquals("None", pango.getLineage());
 		
-		HttpResponse<InputStream> resp = Unirest.get(urlString).asBinary();
-		Map<?, ?> payload = Json.loads(new InputStreamReader(resp.getBody()), new TypeToken<Map<?, ?>>() {});
+		Map<?, ?> payload;
+		try (Reader reader = new InputStreamReader(URI.create(urlString).toURL().openStream(), StandardCharsets.UTF_8)) {
+			payload = Json.loads(reader, new TypeToken<Map<?, ?>>() {});
+		}
 		assertEquals(pango.getRunHash(), (String) payload.get("runHash"));
 		assertEquals(pango.getReportTimestamp(), (String) payload.get("reportTimestamp"));
 		

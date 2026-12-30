@@ -11,9 +11,6 @@ import java.util.TreeSet;
 import java.util.stream.Collectors;
 
 import com.google.gson.reflect.TypeToken;
-import com.mashape.unirest.http.HttpResponse;
-import com.mashape.unirest.http.Unirest;
-import com.mashape.unirest.http.exceptions.UnirestException;
 
 import edu.stanford.hivdb.mutations.Mutation;
 import edu.stanford.hivdb.mutations.MutationSet;
@@ -23,7 +20,10 @@ import edu.stanford.hivdb.viruses.Gene;
 public class SARS2MutationComment {
 
 	public final static SARS2 sars2 = SARS2.getInstance();
-	public final static String URL_PREFIX = "https://s3-us-west-2.amazonaws.com/cms.hivdb.org/chiro-prod/downloads/mutation-comments/";
+	/** A URL, or the path of a resource for the tests */
+	public final static String URL_PREFIX = System.getProperty(
+		"sars2.mutationCommentsPrefix",
+		"https://s3-us-west-2.amazonaws.com/cms.hivdb.org/chiro-prod/downloads/mutation-comments/");
 	public static Map<String, List<SARS2MutationComment>> singletons = new HashMap<>();
 	
 	public static class SARS2BoundMutationComment {
@@ -62,15 +62,9 @@ public class SARS2MutationComment {
 	
 	private static List<SARS2MutationComment> getInstances(String cmtVersion) {
 		if (!singletons.containsKey(cmtVersion)) {
-			HttpResponse<String> response;
-			Map<String, Object> results;
-			try {
-				response = Unirest.get(URL_PREFIX + cmtVersion + ".json")
-					.asString();
-				results = Json.loads(response.getBody(), new TypeToken<Map<String, Object>>() {});
-			} catch (UnirestException e) {
-				throw new RuntimeException(e);
-			}
+			Map<String, Object> results = Json.loads(
+				SARS2DataLoader.loadResource(URL_PREFIX + cmtVersion + ".json"),
+				new TypeToken<Map<String, Object>>() {});
 			cmtVersion = (String) results.get("version");
 			List<?> payload = (List<?>) results.get("payload");
 			List<SARS2MutationComment> commentObjs = new ArrayList<>();
