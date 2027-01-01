@@ -1,9 +1,41 @@
-# The WAR is architecture-independent, so all build stages run natively on the
-# build machine ($BUILDPLATFORM). Only the runtime image is per-platform, which
-# keeps multi-platform releases from running Gradle under emulation.
-FROM --platform=$BUILDPLATFORM hivdb/tomcat-with-postalign:latest AS test-tools
+# Stage 1: Install postalign
+# PyPI has prebuilt wheels for amd64 and arm64, so no compiler is needed.
+# Keep the Debian release of this image (glibc 2.36) older than the Ubuntu
+# release of the runtime image (glibc 2.39), because Python is copied there.
+FROM python:3.13-slim-bookworm AS postalign-installer
+ARG POSTALIGN_VERSION=0.3.2
+RUN pip install --no-cache-dir --only-binary post-align post-align==${POSTALIGN_VERSION}
 
-# Stage 1: Cache Gradle dependencies
+# Stage 2: Build minimap2 (prebuilt for amd64, source build for arm64)
+# Compiling from source under QEMU x86_64 emulation triggers gcc segfaults,
+# so we use the upstream prebuilt amd64 binary and compile from source only for arm64.
+FROM debian:bookworm-slim AS minimap2-builder
+# NOTE: MiniMap2 >= 2.19 can lose one end of a sequence with a long gap unless
+# --no-long-join is added to minimap2Opts in
+# src/main/resources/alignment-config.json. Compare the results before upgrading.
+ARG MINIMAP2_VERSION=2.17
+ARG TARGETARCH
+RUN apt-get -q update && apt-get install -qqy --no-install-recommends curl ca-certificates bzip2 && \
+    if [ "${TARGETARCH}" = "amd64" ]; then \
+        cd /tmp && \
+        curl -sSL https://github.com/lh3/minimap2/releases/download/v${MINIMAP2_VERSION}/minimap2-${MINIMAP2_VERSION}_x64-linux.tar.bz2 -o minimap2.tar.bz2 && \
+        tar jxf minimap2.tar.bz2 && \
+        cp minimap2-${MINIMAP2_VERSION}_x64-linux/minimap2 /usr/local/bin/minimap2; \
+    else \
+        apt-get install -qqy --no-install-recommends make gcc zlib1g-dev libbz2-dev && \
+        cd /tmp && \
+        curl -sSL https://github.com/lh3/minimap2/archive/v${MINIMAP2_VERSION}.tar.gz -o minimap2.tar.gz && \
+        tar zxf minimap2.tar.gz && \
+        cd minimap2-${MINIMAP2_VERSION} && \
+        make arm_neon=1 aarch64=1 && \
+        cp minimap2 /usr/local/bin/minimap2; \
+    fi
+
+# The WAR is architecture-independent, so the Gradle stages run natively on the
+# build machine ($BUILDPLATFORM). This keeps multi-platform releases from running
+# Gradle under emulation.
+
+# Stage 3: Cache Gradle dependencies
 FROM --platform=$BUILDPLATFORM eclipse-temurin:25-jdk-noble AS dependencies-installer
 COPY gradlew build.gradle settings.gradle /sierra/
 COPY gradle/wrapper/gradle-wrapper.jar gradle/wrapper/gradle-wrapper.properties /sierra/gradle/wrapper/
@@ -13,25 +45,50 @@ COPY asi_interpreter/build.gradle /sierra/asi_interpreter/build.gradle
 WORKDIR /sierra
 RUN /sierra/gradlew dependencies
 
-# Stage 2: Build Sierra-SARS2 WAR (postalign + minimap2 pulled from base image for tests)
-FROM --platform=$BUILDPLATFORM eclipse-temurin:25-jdk-noble AS builder
-COPY --from=dependencies-installer /sierra/ /sierra/
-COPY --from=dependencies-installer /root/ /root/
-COPY --from=test-tools /usr/local/bin/python3.11 /usr/local/bin/python3.11
-COPY --from=test-tools /usr/local/lib/python3.11 /usr/local/lib/python3.11
-COPY --from=test-tools /usr/local/lib/libpython3.11.so.1.0 /usr/local/lib/
-RUN ldconfig
-COPY --from=test-tools /usr/local/bin/postalign /usr/local/bin/postalign
-COPY --from=test-tools /usr/local/bin/minimap2 /usr/local/bin/minimap2
-WORKDIR /sierra
+# Stage 4: Build the Sierra-SARS2 WAR
+FROM --platform=$BUILDPLATFORM dependencies-installer AS builder
 COPY sierra-core /sierra/sierra-core
 COPY sierra-graphql /sierra/sierra-graphql
 COPY asi_interpreter /sierra/asi_interpreter
 COPY src /sierra/src
 RUN /sierra/gradlew assemble
-RUN mv build/libs/Sierra-SARS2-*.war build/libs/Sierra-SARS2.war 2>/dev/null
+RUN mv build/libs/Sierra-SARS2-*.war build/libs/Sierra-SARS2.war
 
-# Stage 3: Runtime image
-FROM hivdb/tomcat-with-postalign:latest
+# Stage 5: Runtime image
+FROM eclipse-temurin:25-jre-noble
+
+# Install Tomcat
+ARG TOMCAT_VERSION=10.1.63
+RUN apt-get -q update && \
+    apt-get install -qqy --no-install-recommends curl && \
+    cd /tmp && \
+    curl -sSL https://archive.apache.org/dist/tomcat/tomcat-10/v${TOMCAT_VERSION}/bin/apache-tomcat-${TOMCAT_VERSION}.tar.gz -o tomcat.tar.gz && \
+    tar zxf tomcat.tar.gz && \
+    mkdir -p /usr/share/tomcat10 && \
+    mv apache-tomcat-${TOMCAT_VERSION} /usr/share/tomcat10/ && \
+    ln -s /usr/share/tomcat10/apache-tomcat-${TOMCAT_VERSION} /usr/share/tomcat && \
+    rm -rf /usr/share/tomcat/webapps/* && \
+    chmod +x /usr/share/tomcat/bin/*.sh && \
+    cp /usr/share/tomcat/conf/web.xml /root/web.dev.xml && \
+    cp /usr/share/tomcat/conf/web.xml /root/web.prod.xml && \
+    sed -i 's/<Context>/<Context privileged="true">/' /usr/share/tomcat/conf/context.xml && \
+    rm -rf /tmp/* /var/lib/apt/lists/*
+
 ENV CATALINA_OPTS="-Xms1024M -Xmx6144M -XX:+UseG1GC -XX:MaxHeapFreeRatio=30 -XX:MinHeapFreeRatio=10"
-COPY --from=builder /sierra/build/libs/Sierra-SARS2.war /usr/share/tomcat/webapps
+ENV LC_ALL=C.UTF-8
+ENV LANG=C.UTF-8
+
+COPY --from=minimap2-builder /usr/local/bin/minimap2 /usr/local/bin/minimap2
+
+# Copy postalign and its Python runtime
+COPY --from=postalign-installer /usr/local/bin/python3.13 /usr/local/bin/python3.13
+COPY --from=postalign-installer /usr/local/lib/python3.13 /usr/local/lib/python3.13
+COPY --from=postalign-installer /usr/local/lib/libpython3.13.so.1.0 /usr/local/lib/
+RUN ldconfig
+COPY --from=postalign-installer /usr/local/bin/postalign /usr/local/bin/postalign
+
+COPY docker/tomcat-entrypoint.sh /usr/bin/entrypoint
+COPY --from=builder /sierra/build/libs/Sierra-SARS2.war /usr/share/tomcat/webapps/
+
+EXPOSE 8080
+ENTRYPOINT ["/usr/bin/entrypoint"]
